@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Daftar",
+    "slug": "daftar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#5F6F52"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.daftar.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#5F6F52"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.daftar.app",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d6e68f3f-5add-433a-97e0-adb19a22efc3"
+      }
+    },
+    "owner": "abdurahim1991",
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/auth"
+    ]
+  }
+}
